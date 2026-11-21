@@ -1,23 +1,15 @@
 # 📖 ReadEase – Text Complexity Analyzer
-> **Tagline:** Understand your text. Simplify your reading.  
-> **Category:** Natural Language Processing (NLP) + Machine Learning  
-> **Level:** Beginner – Intermediate Academic Mini/Major Project  
+> Tagline: Understand your text. Simplify your reading.  
+> Category: Natural Language Processing (NLP) + Machine Learning  
+> Level: Beginner – Intermediate Academic Mini/Major Project  
 
 ---
 
-## 🌟 Overview
-**ReadEase** is an end-to-end NLP-powered application that evaluates English text complexity, detects uncommon or multi-syllabic vocabulary, computes standard mathematical readability scores, analyzes sentence structures, tags parts of speech (POS), and suggests context-preserving simplifications.
+🌟 Overview
+ReadEase is an end-to-end NLP-powered application that evaluates English text complexity, detects uncommon or multi-syllabic vocabulary, computes standard mathematical readability scores, analyzes sentence structures, tags parts of speech (POS), and suggests context-preserving simplifications.
 
 ReadEase is engineered to feel like a modern SaaS product while maintaining strict academic rigor, transparent mathematical formulas, and zero dependence on paid third-party APIs.
 
----
-
-## 🎯 Five Core Questions ReadEase Answers
-1. **How difficult is this text to read?** (Flesch Reading Ease score from 0–100)
-2. **What is the estimated reading level?** (Flesch-Kincaid Grade Level, Gunning Fog, Coleman-Liau, ARI)
-3. **Which words make the text difficult?** (Interactive color highlighting + Zipf lexical frequency & syllable metrics)
-4. **Are sentences too long?** (Sentence length distribution & clarity warnings for sentences > 25 words)
-5. **How can the text be made easier?** (Rule-based substitution dictionary with before/after score delta comparison)
 
 ---
 
@@ -141,5 +133,4 @@ In addition to traditional rule-based NLP, ReadEase includes an integrated **Sup
 
 ---
 
-## 🎓 College Viva Q&A Cheat Sheet
-See [`PROJECT_REPORT.md`](file:///c:/Users/hp/Pictures/AppIzone/ReadEase%20%E2%80%93%20Text%20Complexity%20Analyzer/PROJECT_REPORT.md) for the complete 16+ viva questions and answers covering tokenization, lemmatization vs stemming, Zipf law, and algorithm limitations.
+
